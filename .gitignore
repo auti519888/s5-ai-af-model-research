@@ -1,0 +1,44 @@
+# 二进制与构建产物：一律不入库
+*.bin
+*.BIN
+*.upd
+*.UPD
+*.s5p
+*.S5P
+*.o
+*.elf
+*.a
+*.so
+*.dll
+*.exe
+
+# 固件与分区切片可能落在任意目录，按名字兜一层
+S5___V2*.bin
+S5___V3*.bin
+MC801*.upd
+MC801e*.upd
+*_hm_d_nw*.bin
+official_*.bin
+
+# 本地构建产物
+dist/
+work/
+build/
+out/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# 校验与报告（可能含本机路径）
+*.log
+verify_report*.txt
